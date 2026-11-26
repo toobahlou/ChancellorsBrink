@@ -2,6 +2,13 @@
 
 Newest first within each topic. Ask Todd before reversing any of these.
 
+## Latest direction (26 Nov 2026), which overrides older items below
+
+- **It's an information map, not a game.** The information should talk. People should see it's a war from the data, without characters. See INFO_MAP_BRIEF.md.
+- **Info first, with lenses**, in the style of Karpathy's usaciv.
+- The world view (nodes, countries, treasuries) is a far later part, if at all.
+- 3D soldiers and the battlefield are parked.
+
 ## Purpose
 
 - The aim is education. The game exists to turn people into participants in the research, not just viewers.

@@ -16,6 +16,7 @@ Everything in the game is DEMO DATA today. Never post its numbers anywhere.
 
 ## Read these, in this order
 
+0. `docs/INFO_MAP_BRIEF.md`: **the current direction.** An information map, not a game. It overrides older plans.
 1. `docs/HANDOVER.md`: what exists, how the code works, what's broken.
 2. `docs/DECISIONS.md`: every decision Todd has made. Don't re-open these without asking him.
 3. `docs/COLLECTOR_BRIEF.md`: the next job. Real data.

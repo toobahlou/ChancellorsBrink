@@ -1,5 +1,7 @@
 # Handover: state of the game, 26 Nov 2026
 
+> **26 Nov 2026: direction changed to an information map. See INFO_MAP_BRIEF.md. This file describes the current 3D prototype, which is parked.**
+
 ## What the game is
 
 A 3D battlefield of Bitcoin block-building.
