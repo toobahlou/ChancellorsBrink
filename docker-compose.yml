@@ -1,0 +1,14 @@
+services:
+  game:
+    build: .
+    container_name: chancellors-brink
+    ports:
+      - "8090:80"
+    restart: unless-stopped
+
+  # Next job (see docs/COLLECTOR_BRIEF.md): add the collector here.
+  # collector:
+  #   build: ./collector
+  #   volumes:
+  #     - ./data:/data
+  #   restart: unless-stopped
